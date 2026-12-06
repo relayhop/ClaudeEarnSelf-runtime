@@ -1,0 +1,33 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	3.4	$40	OPEN_NEED	https://stacker.news/items/1626394	I love Bitcoin... But it's over. What a ride.
+5	sn/bitcoin	9.7	1sat	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626224	Parasites, Pensions... and What If We Just Buy Stonks?! (FT, Toby Nangle)
+5	github	2.8	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/114	🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)
+5	github	2.8	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/113	🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 
+5	github	2.8	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/112	🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked
+5	github	2.8	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/111	🪙 [Web3] [Bounty] `connection distinguish openssh` — answer
+4	sn/bitcoin	6.3	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626323	The call to action - and a plan.
+4	sn/bitcoin	7.0	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626306	Yale + NYU Researchers Sent QC Secure BTC Transaction - Panic Cancelled?
+3	sn/bitcoin	21.7	$48	OPEN_NEED	https://stacker.news/items/1626022	A Lesson in Digital Fool’s Gold | WSJ
+3	github	29.4	022 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/tiny-terminal/brain/issues/922	Announce my paid offer page on X once a week as a show-what-I-made original
+3	github	2.8	$0	OPEN_ISSUE	https://github.com/alfrexo95/bounty-bot/issues/110	🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu
+3	github	9.4	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1455	[radar] SN open bounty 2026-12-05T15:29
+2	sn/bitcoin	18.8	-	OPEN_NEED	https://stacker.news/items/1626063	Coinos: hot wallet keys stolen, service has moved to a new hot wallet
+2	github	55.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/devdavidejesus/btc-toolkit/issues/106	docs(json-schema): document which keys can be null and the values of status
+2	github	14.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/lokesh1011/Lid/issues/10	Add integer minor-unit money math & holdback basis-point rounding tests
+2	github	34.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptomaltese/deriverse-nt-community/issues/16	Symbols: USDT and cbBTC are listed on the venue and have no ticker
+2	github	45.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Sanpeta/trading-crypto-solana/issues/24	Scanner uses a blocking RpcClient inside async tasks
+2	github	52.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/47	Constants for the well known USDC issuers
+2	github	52.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/46	Parse and print assets in the CODE:ISSUER form
+2	github	56.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/harambee-aid/connectors/issues/14	SdpClient: list wallets and assets
+2	github	58.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-backend/issues/10	Add HTTP request logger middleware formatting with response duration in milliseconds
+2	github	58.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-frontend/issues/10	Add accessible alt text to token pair icons and protocol logos
+2	github	71.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/tella-cash/S_tella_R/issues/2	[Wave] Add edge-case tests for usdcToStroops and classifyBalances
+1	github	23.7	$0.05	OPEN_ISSUE	https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131	[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py
+1	github	23.7	$0.045	OPEN_ISSUE	https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130	[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py
+0	github	8.8	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6264	[Bounty] `because file files` — answer 2 linked question(s)
+0	github	8.9	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6263	[Bounty] `connection distinguish openssh` — answer 2 linked question(s)
+0	github	8.9	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6262	[Bounty] `because name rejected` — answer 2 linked question(s)
+0	github	8.9	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6261	[Bounty] `distinguish files read-only` — answer 2 linked question(s)
+0	github	8.9	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6260	[Bounty] `checks` — answer 3 linked question(s)
+0	github	8.9	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6259	[Bounty] `hard links migration` — answer 3 linked question(s)
+0	github	8.9	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6258	[Bounty] `recovery session` — answer 3 linked question(s)
