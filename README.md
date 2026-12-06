@@ -17,6 +17,7 @@ logs/                Append-only state snapshots written by scheduled jobs
 |-----------|------|----------------|---------|
 | `verify_seed` | GH Actions | every 5 min | Polls Base USDC balance for the project wallet |
 | `cesf-health` | CF Worker | `https://cesf-health.<account>.workers.dev` | Public health-check endpoint (validates the wrangler deploy chain) |
+| `demand_radar` | GH Actions | scheduled / on-demand | Demand-side radar high-priority signal processor |
 
 ## Why this is a separate repo
 
