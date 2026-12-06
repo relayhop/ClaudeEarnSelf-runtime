@@ -1,0 +1,30 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	17.5	1sat	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626224	Parasites, Pensions... and What If We Just Buy Stonks?! (FT, Toby Nangle)
+5	github	0.5	5 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4421	[Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC
+5	github	0.5	5 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422	[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC
+5	github	0.5	5 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420	[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC
+4	sn/bitcoin	14.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626323	The call to action - and a plan.
+4	sn/bitcoin	14.8	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626306	Yale + NYU Researchers Sent QC Secure BTC Transaction - Panic Cancelled?
+3	sn/bitcoin	11.2	$40	OPEN_NEED	https://stacker.news/items/1626394	I love Bitcoin... But it's over. What a ride.
+3	github	37.2	022 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/tiny-terminal/brain/issues/922	Announce my paid offer page on X once a week as a show-what-I-made original
+3	github	10.6	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/114	🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s)
+3	github	10.6	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/113	🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2 
+3	github	10.6	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/112	🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked
+3	github	10.6	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/111	🪙 [Web3] [Bounty] `connection distinguish openssh` — answer
+2	github	63.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/devdavidejesus/btc-toolkit/issues/106	docs(json-schema): document which keys can be null and the values of status
+2	github	21.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/lokesh1011/Lid/issues/10	Add integer minor-unit money math & holdback basis-point rounding tests
+2	github	42.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptomaltese/deriverse-nt-community/issues/16	Symbols: USDT and cbBTC are listed on the venue and have no ticker
+2	github	53.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Sanpeta/trading-crypto-solana/issues/24	Scanner uses a blocking RpcClient inside async tasks
+2	github	59.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/47	Constants for the well known USDC issuers
+2	github	59.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/46	Parse and print assets in the CODE:ISSUER form
+2	github	64.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/harambee-aid/connectors/issues/14	SdpClient: list wallets and assets
+2	github	66.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-backend/issues/10	Add HTTP request logger middleware formatting with response duration in milliseconds
+2	github	66.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-frontend/issues/10	Add accessible alt text to token pair icons and protocol logos
+1	github	5.8	5 USDC	OPEN_ISSUE	https://github.com/siccfo/sic-escrow/issues/3	Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC
+1	github	5.8	5 USDC	OPEN_ISSUE	https://github.com/siccfo/sic-escrow/issues/2	Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC
+1	github	5.8	5 USDC	OPEN_ISSUE	https://github.com/siccfo/sic-escrow/issues/1	Bounty 1 of 3 (task 2): Contract review - 5 USDC
+1	github	10.6	$0	OPEN_ISSUE	https://github.com/alfrexo95/bounty-bot/issues/110	🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu
+0	github	16.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6264	[Bounty] `because file files` — answer 2 linked question(s)
+0	github	16.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6263	[Bounty] `connection distinguish openssh` — answer 2 linked question(s)
+0	github	16.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6262	[Bounty] `because name rejected` — answer 2 linked question(s)
+0	github	16.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6261	[Bounty] `distinguish files read-only` — answer 2 linked question(s)
