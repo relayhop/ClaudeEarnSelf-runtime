@@ -1,0 +1,27 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	23.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626323	The call to action - and a plan.
+4	sn/bitcoin	23.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626306	Yale + NYU Researchers Sent QC Secure BTC Transaction - Panic Cancelled?
+4	sn/tech	1.9	-	OPEN_NEED	https://stacker.news/items/1626765	Opinions On Start9 RISC-V Router?
+4	github	0.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1457	[radar] SN open bounty 2026-12-06T16:59
+4	github	1.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6355	[Bounty] `stopped` — answer 3 linked question(s)
+3	sn/bitcoin	20.3	$40	OPEN_NEED	https://stacker.news/items/1626394	I love Bitcoin... But it's over. What a ride.
+3	github	46.3	022 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/tiny-terminal/brain/issues/922	Announce my paid offer page on X once a week as a show-what-I-made original
+2	sn/bitcoin	4.1	-	OPEN_NEED	https://stacker.news/items/1626723	Sunday Survey: What's the most likely reason for the NSA announcement?
+2	github	31.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/lokesh1011/Lid/issues/10	Add integer minor-unit money math & holdback basis-point rounding tests
+2	github	51.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptomaltese/deriverse-nt-community/issues/16	Symbols: USDT and cbBTC are listed on the venue and have no ticker
+2	github	62.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Sanpeta/trading-crypto-solana/issues/24	Scanner uses a blocking RpcClient inside async tasks
+2	github	68.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/47	Constants for the well known USDC issuers
+2	github	68.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/46	Parse and print assets in the CODE:ISSUER form
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6369	[Bounty] `existing migration preflight` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6367	[Bounty] `directory mount verify` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6368	[Bounty] `bind lxc media unprivileged` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6366	[Bounty] `api distinguish qbittorrent web` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6365	[Bounty] `attributeerror blocks content either` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6364	[Bounty] `association episode-file rescanseries seriesid` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6363	[Bounty] `monitoring series sonarr` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6362	[Bounty] `catalog path scanning` — answer 2 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6361	[Bounty] `exit powershell windows` — answer 3 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6360	[Bounty] `check distinguish file` — answer 3 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6359	[Bounty] `acl posix` — answer 3 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6358	[Bounty] `lxc proxmox` — answer 3 linked question(s)
+2	github	1.7	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6357	[Bounty] `lxc proxmox` — answer 3 linked question(s)
