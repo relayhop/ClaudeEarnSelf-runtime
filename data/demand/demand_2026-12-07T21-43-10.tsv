@@ -1,0 +1,30 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/tech	5.1	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1627263	Looking for alternatives to AnyDesk, TeamViewer, etc. | RustDesk
+4	github	1.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6443	[Bounty] `mcp parse response unable` — answer 3 linked question(s)
+4	github	1.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6441	[Bounty] `torrent` — answer 3 linked question(s)
+4	github	1.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6440	[Bounty] `file library torrent` — answer 3 linked question(s)
+4	github	1.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6439	[Bounty] `force qbittorrent` — answer 5 linked question(s)
+4	github	1.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6438	[Bounty] `failure specific` — answer 9 linked question(s)
+4	github	2.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1460	[radar] SN open bounty 2026-12-07T19:03
+3	github	5.9	860 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/mutual/issues/4	Claim form accepts amounts larger than the pool balance — the contract rejects them
+2	sn/bitcoin	7.1	-	OPEN_NEED	https://stacker.news/items/1627208	What's Your Favourite "Bitcoin Killer" Take?
+2	github	4.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-dashboard/issues/3	Dashboard: export invoices as CSV
+2	github	4.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-core/issues/8	velo-pay: idempotent testnet deploy script
+2	github	5.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/4	README promises a fee calculator the cash-out panel doesn't have; the MoneyGram link goes to the generic homepage
+2	github	5.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/3	Slippage tolerance is hardcoded at 0.5% with no way to change it
+2	github	5.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/ochojilalucyochanya-byte/Tidepool/issues/2	Network stats refresh once at load — only the ledger is on an interval
+2	github	5.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/stellar-playground/issues/2	README promises Hello World and Increment example presets that don't exist
+2	github	9.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Labquorum/labquorum-web/issues/30	Docs: write a "Challenging a certificate" guide
+2	github	13.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/reseed-labs/reseed/issues/16	Improve account.options and asset.code schema validation messages
+2	github	15.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/4	Cover edge cases in @stellaros/utils money and date helpers
+2	github	15.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/2	Add InvoiceStatusBadge and Money display components to the web app
+2	github	58.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/lokesh1011/Lid/issues/10	Add integer minor-unit money math & holdback basis-point rounding tests
+2	github	1.3	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6447	[Bounty] `dry files rsync run` — answer 2 linked question(s)
+2	github	1.3	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6446	[Bounty] `hard media migration` — answer 2 linked question(s)
+2	github	1.3	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6445	[Bounty] `cli pattern there` — answer 2 linked question(s)
+2	github	1.3	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6444	[Bounty] `failure report validation` — answer 2 linked question(s)
+2	github	1.3	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6442	[Bounty] `service` — answer 3 linked question(s)
+2	github	13.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1459	[radar] SN open bounty 2026-12-07T07:51
+2	github	16.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/hanzoai/benchmarks/issues/7	Zen 7: independent factorial evaluation and public release scorecard
+2	github	16.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/hanzoai/enso/issues/1	Zen 7: learn evidence-gated routing and compute budgets from distributed benchmarks
+2	github	16.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/hanzoai/engine/issues/197	Zen 7: native Metal recurrence and hardware-specialized autotuning integration
