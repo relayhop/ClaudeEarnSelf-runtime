@@ -1,0 +1,10 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	13.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1626828	Am I Worried About Bitcoin’s Future?
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/4	Cover edge cases in @stellaros/utils money and date helpers
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/2	Add InvoiceStatusBadge and Money display components to the web app
+3	github	60.4	022 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/tiny-terminal/brain/issues/922	Announce my paid offer page on X once a week as a show-what-I-made original
+2	sn/bitcoin	11.2	-	OPEN_NEED	https://stacker.news/items/1626883	Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss
+2	sn/bitcoin	18.3	-	OPEN_NEED	https://stacker.news/items/1626723	Sunday Survey: What's the most likely reason for the NSA announcement?
+2	sn/tech	16.0	-	OPEN_NEED	https://stacker.news/items/1626765	Opinions On Start9 RISC-V Router?
+2	github	45.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/lokesh1011/Lid/issues/10	Add integer minor-unit money math & holdback basis-point rounding tests
+2	github	65.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptomaltese/deriverse-nt-community/issues/16	Symbols: USDT and cbBTC are listed on the venue and have no ticker
