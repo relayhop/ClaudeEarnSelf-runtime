@@ -1,0 +1,33 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	18.8	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1627504	A Design for a Bitcoin Cryptography Upgrade - Bitcoin Core
+4	sn/bitcoin	13.3	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1627580	[AskSN] Where is the evidence that secp256k1 is broken?
+4	sn/bitcoin	21.7	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1627425	Peter Wuille's hyrid elliptic curve - post quantum cryptography proposal
+4	github	2.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/126	🪙 [Web3] Draft HIP amendment: research-bound model identity
+4	github	2.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/125	🪙 [Web3] Research evidence conformance: native SDK capture,
+3	github	22.0	$12	OPEN_ISSUE,LOW_COMP	https://github.com/Vera-Protocal/VeraOS/issues/69	fix(extractor): handle negative numbers, scientific notation, and multi-currency symbols
+3	github	27.9	860 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/mutual/issues/4	Claim form accepts amounts larger than the pool balance — the contract rejects them
+2	sn/bitcoin	20.1	-	OPEN_NEED	https://stacker.news/items/1627462	Arch Linux or Windows 11 for my grandmother's Bitcoin self-custody setup?
+2	github	10.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/sonoflawal-1/endow/issues/4	fix(web): filter executed grants in ImpactSection and show real asset symbols instead of 'tokens'
+2	github	26.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-dashboard/issues/3	Dashboard: export invoices as CSV
+2	github	26.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-core/issues/8	velo-pay: idempotent testnet deploy script
+2	github	27.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/4	README promises a fee calculator the cash-out panel doesn't have; the MoneyGram link goes to the generic homepage
+2	github	27.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/3	Slippage tolerance is hardcoded at 0.5% with no way to change it
+2	github	27.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/ochojilalucyochanya-byte/Tidepool/issues/2	Network stats refresh once at load — only the ledger is on an interval
+2	github	27.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/stellar-playground/issues/2	README promises Hello World and Increment example presets that don't exist
+2	github	31.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Labquorum/labquorum-web/issues/30	Docs: write a "Challenging a certificate" guide
+2	github	35.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/reseed-labs/reseed/issues/16	Improve account.options and asset.code schema validation messages
+2	github	37.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/4	Cover edge cases in @stellaros/utils money and date helpers
+2	github	37.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/2	Add InvoiceStatusBadge and Money display components to the web app
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6515	[Bounty] `against export files verified` — answer 2 linked question(s)
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6514	[Bounty] `container independently verified` — answer 2 linked question(s)
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6513	[Bounty] `rescanseries sonarr verify` — answer 2 linked question(s)
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6512	[Bounty] `current incomplete torrent` — answer 2 linked question(s)
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6511	[Bounty] `checks container filesystem` — answer 2 linked question(s)
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6510	[Bounty] `command optional` — answer 3 linked question(s)
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6509	[Bounty] `read-only separate` — answer 3 linked question(s)
+2	github	0.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6508	[Bounty] `deletefiles false qbittorrent` — answer 3 linked question(s)
+0	github	9.4	-	OPEN_ISSUE	https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12	[100 JNZ] Discord bot example
+0	github	9.4	-	OPEN_ISSUE	https://github.com/janzeerOrg/janzeer-sdk-python/issues/13	[100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display
+0	github	9.4	-	OPEN_ISSUE	https://github.com/janzeerOrg/janzeer-node/issues/5	[50 JNZ] Home Assistant sensors for a node
+0	github	9.4	-	OPEN_ISSUE	https://github.com/janzeerOrg/janzeer-node/issues/4	[50 JNZ] Grafana dashboard for a validator
+0	github	9.4	-	OPEN_ISSUE	https://github.com/janzeerOrg/janzeer-docs/issues/1	[50 JNZ] Translate the user guide into your language
