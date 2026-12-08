@@ -1,0 +1,15 @@
+# tag	source	age_h	bounty	ncom	url	title
+FRESH	sn/bitcoin	2.0	0	0	https://stacker.news/items/1627658	Cassis integration at the Arkade wallet
+FRESH	github	3.7	0	5	https://github.com/janzeerOrg/janzeer-sdk-ts/issues/12	[100 JNZ] Discord bot example
+FRESH	github	3.7	0	4	https://github.com/janzeerOrg/janzeer-sdk-python/issues/13	[100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display
+FRESH	github	3.7	0	4	https://github.com/janzeerOrg/janzeer-node/issues/5	[50 JNZ] Home Assistant sensors for a node
+FRESH	github	3.7	0	4	https://github.com/janzeerOrg/janzeer-node/issues/4	[50 JNZ] Grafana dashboard for a validator
+FRESH	github	3.7	0	4	https://github.com/janzeerOrg/janzeer-docs/issues/1	[50 JNZ] Translate the user guide into your language
+FRESH	github	5.4	0	2	https://github.com/hanzoai/benchmarks/issues/8	Research evidence conformance: native SDK capture, reproducible model benchmarks and public readback
+FRESH	github	5.4	0	3	https://github.com/hanzoai/hips/issues/100	Draft HIP amendment: research-bound model identity, alpha admission and evidence-gated publication
+FRESH	github	5.5	0	3	https://github.com/hanzoai/research/issues/9	Community bounty: World-model and continual-learning literature review
+FRESH	github	5.5	0	1	https://github.com/hanzoai/research/issues/8	Community bounty: Efficient native Rust latent-model inference and training primitives
+FRESH	github	5.5	0	4	https://github.com/hanzoai/research/issues/7	Community bounty: Continual learning and test-time adaptation evaluation
+FRESH	github	5.5	0	2	https://github.com/hanzoai/research/issues/6	Community bounty: Persistent local belief graphs and multimodal event evaluation
+FRESH	github	5.5	0	1	https://github.com/hanzoai/research/issues/5	Community bounty: Active inference and epistemic planning benchmark
+FRESH	github	5.5	0	1	https://github.com/hanzoai/research/issues/4	Community bounty: Action-conditioned latent world model benchmark
