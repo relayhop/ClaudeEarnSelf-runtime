@@ -1,0 +1,31 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	22.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1627580	[AskSN] Where is the evidence that secp256k1 is broken?
+4	github	0.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/post-quantum-reserve/core/issues/12	[T2 Bounty: $75 USDC / 200 pts] Formalize Mersenne31 (p = 2^31 - 1) Field Arithmetic or WOTS+ Hash-Chain Soundness in Le
+4	github	0.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/post-quantum-reserve/core/issues/11	[T2 Bounty: $75 USDC / 200 pts] Build Clean-Room Rust Post-Quantum Signature Benchmark Harness (crates/pq-bench — RFC-00
+3	github	30.9	$12	OPEN_ISSUE,LOW_COMP	https://github.com/Vera-Protocal/VeraOS/issues/69	fix(extractor): handle negative numbers, scientific notation, and multi-currency symbols
+3	github	36.8	860 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/mutual/issues/4	Claim form accepts amounts larger than the pool balance — the contract rejects them
+2	github	8.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Guardrail-protocol/guardrail-frontend/issues/1	Add .env.example
+2	github	19.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/sonoflawal-1/endow/issues/4	fix(web): filter executed grants in ImpactSection and show real asset symbols instead of 'tokens'
+2	github	35.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-dashboard/issues/3	Dashboard: export invoices as CSV
+2	github	35.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-core/issues/8	velo-pay: idempotent testnet deploy script
+2	github	36.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/4	README promises a fee calculator the cash-out panel doesn't have; the MoneyGram link goes to the generic homepage
+2	github	36.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/3	Slippage tolerance is hardcoded at 0.5% with no way to change it
+2	github	36.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/ochojilalucyochanya-byte/Tidepool/issues/2	Network stats refresh once at load — only the ledger is on an interval
+2	github	36.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/stellar-playground/issues/2	README promises Hello World and Increment example presets that don't exist
+2	github	40.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Labquorum/labquorum-web/issues/30	Docs: write a "Challenging a certificate" guide
+2	github	44.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/reseed-labs/reseed/issues/16	Improve account.options and asset.code schema validation messages
+2	github	45.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/4	Cover edge cases in @stellaros/utils money and date helpers
+2	github	45.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/BizoraOS/StellarOS/issues/2	Add InvoiceStatusBadge and Money display components to the web app
+2	github	0.2	-	OPEN_ISSUE	https://github.com/post-quantum-reserve/core/issues/10	[T1 Bounty: $15 USDC / 60 pts] Prove Challenge 04: extract_proof_length_eq_path (~30k tokens)
+2	github	0.2	-	OPEN_ISSUE	https://github.com/post-quantum-reserve/core/issues/9	[T1 Bounty: $10 USDC / 40 pts] Prove Challenge 03: valid_batch_conservation_append (~20k tokens)
+2	github	0.2	-	OPEN_ISSUE	https://github.com/post-quantum-reserve/core/issues/8	[T1 Bounty: $10 USDC / 40 pts] Prove Challenge 02: cumulative_block_supply_mono (~20k tokens)
+2	github	0.2	-	OPEN_ISSUE	https://github.com/post-quantum-reserve/core/issues/7	[T1 Bounty: $5 USDC / 30 pts] Prove Challenge 01: difficulty_clamp_bounds (~15k tokens)
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-tmplpath/issues/8	[loaders] Hide templates from listings
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-tmplpath/issues/6	[loaders] Transform names before lookup
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-tmplpath/issues/5	[loaders] Remember where a template was found
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-tmplpath/issues/4	[loaders] Search path priority
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-tmplpath/issues/3	[loaders] Validate template names
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-tmplpath/issues/2	[loaders] Normalize template names
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-tmplpath/issues/1	[loaders] Fallback search paths
+2	github	7.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/bounty-tmplseek/issues/8	[loaders] Hide templates from listings
+0	github	7.6	-	OPEN_ISSUE	https://github.com/dmarzzz/bounty-tmplpath/issues/7	[loaders] Expand `~` and environment variables in search paths
