@@ -1,0 +1,32 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	2.7	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426	[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights
+4	sn/bitcoin	8.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1628606	Will There Be a Successful Bitcoin Softfork by Dec 31st 2027  ?
+3	github	58.4	$12	OPEN_ISSUE,LOW_COMP	https://github.com/Vera-Protocal/VeraOS/issues/69	fix(extractor): handle negative numbers, scientific notation, and multi-currency symbols
+3	github	64.3	860 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/mutual/issues/4	Claim form accepts amounts larger than the pool balance — the contract rejects them
+3	github	11.0	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/tenstorrent/tt-metal/issues/69167	[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights
+3	github	12.5	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/131	🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi
+3	github	12.5	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/130	🪙 [Web3] [Bounty] `already files partial` — answer 2 linked
+3	github	12.5	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/129	🪙 [Web3] [Bounty] `missing parsererror powershell` — answer
+2	sn/bitcoin	18.4	-	OPEN_NEED	https://stacker.news/items/1628310	Fear is the Mind Killer - Arthur Hayes
+2	github	19.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/auwalrg8/Sabi/issues/84	[Send] Extract recipient parsing into a tested, pure-Dart helper (fixes BOLT11 amount bugs)
+2	github	18.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/FluxNimbusAi/tanda/issues/385	[WELCOME] Friendly Testers, Cultural Circle Hosts & AI Agents — Try TandaBill ($0.00 Fee) & Co-Builder Feedback Ledger
+2	github	35.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/Guardrail-protocol/guardrail-frontend/issues/1	Add .env.example
+2	github	46.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/sonoflawal-1/endow/issues/4	fix(web): filter executed grants in ImpactSection and show real asset symbols instead of 'tokens'
+2	github	63.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-dashboard/issues/3	Dashboard: export invoices as CSV
+2	github	63.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/VELOxyz/velo-core/issues/8	velo-pay: idempotent testnet deploy script
+2	github	64.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/4	README promises a fee calculator the cash-out panel doesn't have; the MoneyGram link goes to the generic homepage
+2	github	64.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Valenciajrn/ValaPay/issues/3	Slippage tolerance is hardcoded at 0.5% with no way to change it
+2	github	64.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/ochojilalucyochanya-byte/Tidepool/issues/2	Network stats refresh once at load — only the ledger is on an interval
+2	github	64.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Saharadigitals256/stellar-playground/issues/2	README promises Hello World and Increment example presets that don't exist
+2	github	67.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/Labquorum/labquorum-web/issues/30	Docs: write a "Challenging a certificate" guide
+2	github	71.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/reseed-labs/reseed/issues/16	Improve account.options and asset.code schema validation messages
+2	github	7.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/gitbills/issues/10	[gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio MCP JSON-RPC parity & error-envelope fuzz
+2	github	7.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/gitbills/issues/9	[gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Contributor Credibility Shields (5 Credits)
+2	github	7.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/gitbills/issues/8	[gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection golden vector suite (Node + Python pari
+2	github	7.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/gitbills/issues/7	[gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vectors & parity tests in gitbills prove (5 Cr
+2	github	7.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/gitbills/issues/6	[gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflight (Node + Python parity) (5 Credits)
+2	github	8.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463	[BOUNTY] Suggestion #1357
+2	github	8.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462	[BOUNTY] Suggestion #1359
+2	github	8.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461	[BOUNTY] Suggestion #1311
+2	github	10.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6561	[Bounty] `returns supported url` — answer 2 linked question(s)
+2	github	10.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6560	[Bounty] `canonical path repository` — answer 2 linked question(s)
