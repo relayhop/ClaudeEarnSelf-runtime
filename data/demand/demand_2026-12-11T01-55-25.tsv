@@ -1,0 +1,23 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	11.9	2 USD	OPEN_NEED,LOW_COMP	https://stacker.news/items/1628812	How Espresso's Post-Quantum Bitcoin Transaction works without a soft fork
+4	github	2.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6592	[Bounty] `argument list missing syntax` — answer 2 linked question(s)
+3	sn/bitcoin	5.9	000 BTC	OPEN_NEED	https://stacker.news/items/1629075	Back of the Clanker Math: Attacking EEC takes how long and costs how much?
+3	github	4.7	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428	[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+3	github	16.8	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/132	🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+3	github	20.5	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426	[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights
+3	github	28.8	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/tenstorrent/tt-metal/issues/69167	[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights
+3	github	30.2	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/131	🪙 [Web3] [Bounty] `assistant home` — answer 3 linked questi
+3	github	30.2	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/130	🪙 [Web3] [Bounty] `already files partial` — answer 2 linked
+3	github	30.2	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/129	🪙 [Web3] [Bounty] `missing parsererror powershell` — answer
+3	github	30.2	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/128	🪙 [Web3] [Bounty] `check openssh pinned` — answer 2 linked 
+3	github	30.2	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/127	🪙 [Web3] [Bounty] `assistant home installed` — answer 2 lin
+2	sn/bitcoin	7.8	-	OPEN_NEED	https://stacker.news/items/1629004	Bitcoin is Doom(ed)
+2	github	36.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/auwalrg8/Sabi/issues/84	[Send] Extract recipient parsing into a tested, pure-Dart helper (fixes BOLT11 amount bugs)
+2	github	36.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/FluxNimbusAi/tanda/issues/385	[WELCOME] Friendly Testers, Cultural Circle Hosts & AI Agents — Try TandaBill ($0.00 Fee) & Co-Builder Feedback Ledger
+2	github	53.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Guardrail-protocol/guardrail-frontend/issues/1	Add .env.example
+2	github	64.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/sonoflawal-1/endow/issues/4	fix(web): filter executed grants in ImpactSection and show real asset symbols instead of 'tokens'
+2	github	26.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463	[BOUNTY] Suggestion #1357
+2	github	26.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462	[BOUNTY] Suggestion #1359
+2	github	26.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461	[BOUNTY] Suggestion #1311
+2	github	28.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6561	[Bounty] `returns supported url` — answer 2 linked question(s)
+2	github	28.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6560	[Bounty] `canonical path repository` — answer 2 linked question(s)
