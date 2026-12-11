@@ -1,0 +1,31 @@
+# score	source	age_h	payout_hint	tags	url	title
+7	sn/bitcoin	0.0	1000 sats	OPEN_NEED,LOW_COMP	https://stacker.news/items/1629493	How to make your first sats on Stacker News
+4	sn/bitcoin	7.3	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1629285	A history of Bitcoin battle scars - I didn't write but I'd like to see 👀
+4	sn/bitcoin	4.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1629336	Brekken and Karpelès: quantum won't break Bitcoin, people might
+4	sn/bitcoin	13.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1629231	A two phases approach to the potential cryptography upgrade - pythcoiner
+4	sn/bitcoin	7.1	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1629293	You need to know these 5 laws that control your life.🤔🤫🫶🫶✍️✍️🙏🙏👇👇
+4	sn/tech	8.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1629269	It's alive... IT'S ALIVE! My sunrise lamp is here!
+3	sn/bitcoin	22.0	000 BTC	OPEN_NEED	https://stacker.news/items/1629075	Back of the Clanker Math: Attacking EEC takes how long and costs how much?
+3	github	20.7	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4428	[Bounty] 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+3	github	36.5	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4426	[Bounty] [Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights
+2	sn/bitcoin	23.8	-	OPEN_NEED	https://stacker.news/items/1629004	Bitcoin is Doom(ed)
+2	github	52.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/auwalrg8/Sabi/issues/84	[Send] Extract recipient parsing into a tested, pure-Dart helper (fixes BOLT11 amount bugs)
+2	github	8.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/quencymoriel1/Stellar-Modular-Developer/issues/32	[BUG] `StellarAgentTools.listServices` hardcodes `XLM` formatting, loses `bigint` precision, and caps at 100 services
+2	github	8.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/quencymoriel1/Stellar-Modular-Developer/issues/28	[FEAT] Add `smd init` profile setup and `smd doctor` environment diagnostic command
+2	github	8.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/quencymoriel1/Stellar-Modular-Developer/issues/18	[BUG] `createX402Challenge` hardcodes testnet network, contract ID, and USDC address
+2	github	9.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Timmyjones1/Stellar-PolarisPay/issues/20	[Web] Fix AnchorModal API response unwrapping, eta typo, and error states
+2	github	52.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/FluxNimbusAi/tanda/issues/385	[WELCOME] Friendly Testers, Cultural Circle Hosts & AI Agents — Try TandaBill ($0.00 Fee) & Co-Builder Feedback Ledger
+2	github	69.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Guardrail-protocol/guardrail-frontend/issues/1	Add .env.example
+2	github	7.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/janzeerOrg/janzeer-node/issues/12	[20 JNZ] Field report: a watch-only node for 7 days on your hardware
+2	github	7.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/janzeerOrg/janzeer-sdk-python/issues/16	[50 JNZ] Telegram bot example
+2	github	7.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/janzeerOrg/janzeer-sdk-kotlin/issues/14	[100 JNZ] Android sample app
+2	github	7.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/janzeerOrg/janzeer-cli/issues/13	[50 JNZ] Native macOS build of jz in CI
+2	github	7.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/janzeerOrg/janzeer-node/issues/11	[50 JNZ] Docker Compose: node, Prometheus and the Grafana dashboard
+2	github	14.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6600	[Bounty] `actual directory mounted path` — answer 2 linked question(s)
+2	github	14.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6599	[Bounty] answer 4 linked question(s)
+2	github	18.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6592	[Bounty] `argument list missing syntax` — answer 2 linked question(s)
+2	github	42.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1463	[BOUNTY] Suggestion #1357
+2	github	42.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1462	[BOUNTY] Suggestion #1359
+2	github	42.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1461	[BOUNTY] Suggestion #1311
+1	github	32.8	$3000	OPEN_ISSUE	https://github.com/alfrexo95/bounty-bot/issues/132	🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo
+1	github	44.8	$3000	OPEN_ISSUE	https://github.com/tenstorrent/tt-metal/issues/69167	[Bounty $3000] Fix ttnn.linear fused-bias reads for DRAM width-sharded weights
