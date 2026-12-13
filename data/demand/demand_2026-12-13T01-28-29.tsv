@@ -1,0 +1,27 @@
+# score	source	age_h	payout_hint	tags	url	title
+7	sn/bitcoin	3.1	$10	OPEN_NEED,LOW_COMP	https://stacker.news/items/1630029	bitcoin-doom-clock · Sjors Provoost
+5	github	3.5	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1469	[radar] SN open bounty 2026-12-12T21:58
+4	sn/bitcoin	10.6	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1629839	What's all about the Ledger Taproot news?
+3	github	4.5	$0.005	OPEN_ISSUE,LOW_COMP	https://github.com/bshelby88/raen-bounties/issues/38	BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)
+3	github	4.5	$0.005	OPEN_ISSUE,LOW_COMP	https://github.com/bshelby88/raen-bounties/issues/38	BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)
+3	github	4.6	$0.005	OPEN_ISSUE,LOW_COMP	https://github.com/bshelby88/raen-bounties/issues/37	BOUNTY: Python x402 client for the MCP gateway paid tools/call (EIP-3009 -> real settle + tool result)
+3	github	5.9	10 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432	[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina
+3	github	5.9	15 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433	[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board
+3	github	5.9	15 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4431	[Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet 
+3	github	26.2	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1466	[radar] SN open bounty 2026-12-11T23:16
+2	sn/bitcoin	11.3	-	OPEN_NEED	https://stacker.news/items/1629822	Why Bitcoin needs to move off secp256k1 quickly
+2	sn/bitcoin	20.9	-	OPEN_NEED	https://stacker.news/items/1629709	What’s a NUMS point?
+2	github	4.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/prism-explorer/prism/issues/393	Import Asset again so asset searches work (regression of #220)
+2	github	14.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Kingvic300/KLYRO/issues/12	Docs: "Testnet or mainnet" page with every feature flag and what works where
+2	github	40.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/quencymoriel1/Stellar-Modular-Developer/issues/32	[BUG] `StellarAgentTools.listServices` hardcodes `XLM` formatting, loses `bigint` precision, and caps at 100 services
+2	github	40.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/quencymoriel1/Stellar-Modular-Developer/issues/28	[FEAT] Add `smd init` profile setup and `smd doctor` environment diagnostic command
+2	github	40.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/quencymoriel1/Stellar-Modular-Developer/issues/18	[BUG] `createX402Challenge` hardcodes testnet network, contract ID, and USDC address
+2	github	41.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Timmyjones1/Stellar-PolarisPay/issues/20	[Web] Fix AnchorModal API response unwrapping, eta typo, and error states
+2	github	4.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/bshelby88/raen-bounties/issues/39	BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or document one real defect
+2	github	7.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1466	[BOUNTY] Suggestion #1369
+2	github	25.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6625	[Bounty] `assistant installed python` — answer 2 linked question(s)
+2	github	25.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6624	[Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s)
+2	github	38.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/janzeerOrg/janzeer-node/issues/12	[20 JNZ] Field report: a watch-only node for 7 days on your hardware
+1	github	7.7	15 USDC	OPEN_ISSUE	https://github.com/siccfo/sic-escrow/issues/26	Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)
+1	github	7.7	10 USDC	OPEN_ISSUE	https://github.com/siccfo/sic-escrow/issues/25	Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)
+1	github	7.7	15 USDC	OPEN_ISSUE	https://github.com/siccfo/sic-escrow/issues/24	Bounty W1-1 (15 USDC): Read-only SIC task board
