@@ -1,0 +1,34 @@
+# score	source	age_h	payout_hint	tags	url	title
+6	sn/bitcoin	4.0	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1631183	Should Bitcoin have a default spokesperson, and should it still be Adam Back?
+5	sn/bitcoin	20.7	758 BTC	OPEN_NEED,LOW_COMP	https://stacker.news/items/1630870	Bitcoin Podcast Digest: The Hurdle Rate #85 – Strive buys Bitcoin's worst week
+5	github	3.9	500 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/xebra-org/xebra/issues/364	SDK README and docs show 500 USDC as "above the maximum"
+5	github	3.9	01 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/xebra-org/xebra/issues/356	/fees: add the fee for transfers from Sui, Solana, Aptos and EVM chains
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/xebra-org/xebra/issues/369	Glossary and translator guide
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/xebra-org/xebra/issues/367	Coin logos for USDT0, PYUSD, USDe, USDG and AUSD
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/xebra-org/xebra/issues/359	Hub FAQ says Xebra has no memo field; it now has one for memo IDs
+3	github	8.1	0000000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/StellarCommons/Stellar-Explain/issues/1694	[core] change_trust removal is never detected: limit is compared to "0" but Horizon returns "0.0000000"
+3	github	8.1	0000000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/StellarCommons/Stellar-Explain/issues/1683	[core] change_trust removal is never detected: limit is compared to "0" but Horizon returns "0.0000000"
+3	github	59.2	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/137	🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to
+3	github	59.2	$0	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/136	🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6 
+2	sn/bitcoin	22.8	-	OPEN_NEED	https://stacker.news/items/1630828	NSAforkwar: where do you stand on the Bitcoin ECC fork?
+2	github	18.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/nirholas/x402-bazaar/issues/2	Add more stablecoins to the USD price table as facilitators list them
+2	github	18.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/nirholas/x402-strip-club/issues/5	bin/mcp.mjs: add a doctor command
+2	github	18.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/nirholas/x402-strip-club/issues/4	Add a Python version of examples/tip-agent.mjs
+2	github	20.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/SoroSentinel/Sorosentinel-intel/issues/140	test(detectors): add case-sensitivity regression tests for Stellar asset codes
+2	github	24.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/streamsync/issues/10	WalletConfig::default() always panics on placeholder pubkeys
+2	github	32.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Soroban-Clear-Sign-Kit/scsk-backend/issues/8	Decode classic Stellar payment and changeTrust operations in summaries
+2	github	53.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/abrarnasirjaffari/RicoAgent/issues/12	[Payments] Build unified Connect Payment Method modal UI with per-rail status badges
+2	github	67.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/prism-explorer/prism/issues/393	Import Asset again so asset searches work (regression of #220)
+2	github	4.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470	[BOUNTY] Suggestion #1378
+2	github	7.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/XHToken/Spark-X2.6/issues/39	HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛
+2	github	12.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1477	[radar] SN open bounty 2026-12-15T04:56
+2	github	14.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6716	[Bounty] `relevant returned search` — answer 2 linked question(s)
+2	github	14.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6715	[Bounty] `appropriate shell way` — answer 2 linked question(s)
+2	github	14.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6714	[Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)
+2	github	14.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6713	[Bounty] `pattern powershell` — answer 3 linked question(s)
+2	github	15.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1475	[radar] SN open bounty 2026-12-15T01:22
+2	github	33.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1473	[radar] SN open bounty 2026-12-14T07:41
+2	github	43.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1471	[radar] SN open bounty 2026-12-13T21:19
+2	github	47.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1470	[radar] SN open bounty 2026-12-13T17:25
+0	github	23.6	-	OPEN_ISSUE	https://github.com/BrianSeong99/journeyman/issues/87	Add a Python version of the Fibonacci demo
+0	github	42.6	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6664	[Bounty] answer 4 linked question(s)
