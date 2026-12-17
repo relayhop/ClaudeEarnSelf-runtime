@@ -1,0 +1,31 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	1.0	$2	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-backend/issues/449	AdminReferralsService.list's activated flag ignores MIN_REFERRAL_QUALIFYING_AMOUNT_USDC (admin-side #345)
+4	github	0.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-frontend/issues/463	docs page Payment link table lists a nonexistent asset_code field; the real field is currency
+4	github	0.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Aboyeji-Isaac/StellarCore/issues/799	[Frontend][Defect][Data Usability] Make the corridor "Export CSV" button work and include the observed rates
+4	github	0.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/PolarisQ-xyz/polaris-oracle/issues/346	README: route table is missing eight live routes, and the /wallets/balance and deploy-command entries are wrong
+4	github	0.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-backend/issues/480	createLinkSchema accepts max_uses above INT range (500) and an expires_at already in the past
+4	github	0.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-frontend/issues/453	docs page claims links can be open-amount (amount_usdc null) but /new rejects any empty or zero amount
+4	github	2.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/StellarEdu/StellarEduPay/issues/2244	Refunds page shows every amount as US dollars (`$x.xx`) whatever the asset or fee currency
+4	github	0.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6787	[Bounty] `native there` — answer 3 linked question(s)
+3	github	15.8	50 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/Yormee-103/PayLoop/issues/285	Read amounts naturally for screen readers
+3	github	4.9	$50	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/56	[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Config
+3	github	4.9	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/55	[BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bo
+3	github	4.9	$200	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4505	[Bounty] [BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] 
+3	github	4.9	$300	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4506	[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] 
+3	github	4.9	$300	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4504	[Bounty] [BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] 
+3	github	4.9	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4502	[Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportuni
+3	github	4.9	$150	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4503	[Bounty] [BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] 
+3	github	4.9	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4500	[Bounty] [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide (EN + zh-CN
+3	github	4.9	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4501	[Bounty] [BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-elope
+3	github	4.9	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4499	[Bounty] [BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#15
+3	github	4.9	$430	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4497	[Bounty] [BOUNTY $430] digitopia376-sketch/bounty-board#71 — [BOUNTY $430] adityasaxena15
+3	github	4.9	$430	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4498	[Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17
+3	github	6.1	$50	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/53	[BOUNTY $50] digitopia376-sketch/bounty-board#70 — [BOUNTY $50] NoFxAiOS/nofx#1575 — [BOUNTY][Docs] Configuration Guide 
+2	github	0.4	-	OPEN_ISSUE	https://github.com/Konfirm-xyz/konfirm-frontend/issues/482	README Pages tables are stale: /referral-promo missing, Treasury "read-only", reconciler "points at RUNBOOK"
+2	github	4.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/mergepay/mergepay-web/issues/1064	Implement trustline verification banner for unsupported Stellar assets
+2	github	4.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/mergepay/mergepay-web/issues/1055	Add form validation schema and inline error messaging for expense creation modal
+2	github	4.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/mergepay/mergepay-web/issues/1008	Add unit tests for shared balance calculation utilities
+2	github	5.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/mxrtins01/sepcheck41/issues/42	test: add unit tests for TokenScorecard zero-total guard and CSV formatting edge cases
+2	github	17.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Arbiter-xyz/arbiter-backend/issues/713	Add docs/glossary.md defining stroops, tiers, quorum, pools and other domain terms
+2	github	17.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Arbiter-xyz/arbiter-backend/issues/685	Add docs/api/workers.md for public worker reads (owed, stake, reputation, analytics)
+1	github	4.9	$430	OPEN_ISSUE	https://github.com/saidanihocine063-lab/floky-board/issues/57	[BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty
