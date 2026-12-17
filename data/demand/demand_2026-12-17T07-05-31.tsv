@@ -1,0 +1,31 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	0.0	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/52	[BOUNTY $5000] digitopia376-sketch/bounty-board#69 — [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11
+5	github	0.1	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/digitopia376-sketch/bounty-board/issues/69	[BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportunityies found
+3	github	8.6	50 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/Yormee-103/PayLoop/issues/285	Read amounts naturally for screen readers
+3	github	17.3	50 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/determined-001/Quay/issues/717	5.72 - "Not yet audited" label and cap notice wherever protected payments appear on mainnet
+3	github	4.1	$150	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/51	[BOUNTY $150] zhangjiayang6835-cyber/bounty-plaza#4487 — [Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty
+3	github	4.1	$300	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/50	[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4489 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty
+3	github	4.1	$200	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/49	[BOUNTY $200] zhangjiayang6835-cyber/bounty-plaza#4488 — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty
+3	github	4.1	$300	OPEN_ISSUE,LOW_COMP	https://github.com/saidanihocine063-lab/floky-board/issues/48	[BOUNTY $300] zhangjiayang6835-cyber/bounty-plaza#4490 — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty
+3	github	4.2	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4496	[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4482 — [Bounty] [BOUNTY $5000
+3	github	4.2	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4494	[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma
+3	github	4.2	$2000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4495	[Bounty] [BOUNTY $2000] zhangjiayang6835-cyber/bounty-plaza#4480 — [Bounty] [BOUNTY $2000
+3	github	4.2	$3000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4493	[Bounty] [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4478 — [Bounty] 🪙 [Web3] [BOU
+3	github	4.2	$100	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4492	[Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUNTY $100] 
+3	github	4.2	$925	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4491	[Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [Web3] [BOUN
+3	github	4.2	$300	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4490	[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live
+3	github	4.2	$200	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4488	[Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery
+3	github	4.2	$300	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4489	[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures
+2	github	10.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/Arbiter-xyz/arbiter-backend/issues/713	Add docs/glossary.md defining stroops, tiers, quorum, pools and other domain terms
+2	github	10.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Arbiter-xyz/arbiter-backend/issues/685	Add docs/api/workers.md for public worker reads (owed, stake, reputation, analytics)
+2	github	10.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Arbiter-xyz/arbiter-app/issues/602	units.js formatUsdc and precision toggle use unguarded localStorage
+2	github	11.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/soumen0818/C-Pay/issues/290	README describes things that don't exist and contradicts the code
+2	github	11.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/soumen0818/C-Pay/issues/289	relayer-service/.env.example and test-relayer.js are stale
+2	github	11.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/soumen0818/C-Pay/issues/288	App/.env.example is stale
+2	github	13.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/ssupportme/support-me/issues/682	Docs: backend-api-reference.md says GET /api/subscriptions and GET /api/withdrawals need no auth and lists a nonexistent
+2	github	14.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/milepost-labs/milepost/issues/797	Money components default to "USDC" when the asset isn't passed
+2	github	17.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/determined-001/Quay/issues/749	8.40 - Render config: the new environment variables in render.yaml and render.mainnet.yaml
+2	github	17.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/determined-001/Quay/issues/736	7.49 - CHANGELOG entries for protected payments
+2	github	17.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/determined-001/Quay/issues/735	7.48 - Threat model update for protected payments
+2	github	17.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/determined-001/Quay/issues/722	5.77 - Accessibility pass on the protected checkout and the reclaim page: labels, focus and contrast in both themes
+1	github	14.7	120 USDC	OPEN_ISSUE	https://github.com/milepost-labs/milepost/issues/767	Money squares: screen readers hear "USDC" for every programme
