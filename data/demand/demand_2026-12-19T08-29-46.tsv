@@ -1,0 +1,35 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	17.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1632985	Choose Your Own Adventure: Bitcoin Upgrade Thoughts"l - Luke de Wolf
+3	github	16.8	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528	[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio
+3	github	16.8	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527	[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance
+3	github	16.8	$100	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525	[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose
+3	github	16.8	$2000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526	[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec
+3	github	19.1	$100	OPEN_ISSUE,LOW_COMP	https://github.com/Directcode2/floky-board/issues/114	[BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastO
+3	github	19.1	$2000	OPEN_ISSUE,LOW_COMP	https://github.com/Directcode2/floky-board/issues/113	[BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA execution and action correctness
+3	github	19.1	$50	OPEN_ISSUE,LOW_COMP	https://github.com/Directcode2/floky-board/issues/111	[BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duration drops the days (d) unit
+3	github	20.0	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1478	[radar] SN open bounty 2026-12-18T12:30
+3	github	36.1	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4519	[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No
+3	github	40.6	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4518	[Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOUNTY $5000
+3	github	40.6	$430	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4516	[Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUNTY $430] 
+3	github	40.6	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4517	[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNTY $50] No
+2	github	25.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/altradits/yebente/issues/5	Recovery UX research: passkey plus backup for beginners
+2	github	34.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/29	[frontend] Lobby empty / loading / error states for the table list
+2	github	34.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/27	[frontend] aria-live announcements + focus-visible for table actions
+2	github	34.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/26	[frontend] Extract design tokens on one surface (pixel-identical)
+2	github	17.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/StreamGive/streamgive-frontend/issues/633	Add tests for tokenSymbol and tokenLabel
+2	github	24.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1058	Remove or replace the unreferenced `api` package that advertises `USDC`, `XLM` and `EURC` send assets
+2	github	24.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1057	Remove the unused stub pages `ui/index.html` and `server/ui/index.html`
+2	github	24.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1012	Docs: `/badge/{corridor}.svg` and `/feed.atom` are served but documented nowhere
+2	github	32.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/mxrtins01/sepcheck41/issues/69	tooling: add --help flag and prerequisite check to scripts/verify-testnet-sac.sh
+2	github	32.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/mxrtins01/sepcheck41/issues/52	test: add unit tests for TokenRunner::decimals, name, and symbol default fallbacks
+2	github	35.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-backend/issues/536	DepositsService.prepareTransferPayment builds a failing tx when sending XLM to an unfunded destination
+2	github	35.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-backend/issues/531	GET /admin/exchange-rate/live claims XLM and EURC rates 'used for fee math'; returns only an XLM display rate
+2	github	35.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Refract-Protocol/refract-frontend/issues/629	AmountInput accepts values that overflow the USDC precision
+2	github	41.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/Aboyeji-Isaac/StellarCore/issues/856	[Frontend] Show proper country names for every reviewed corridor
+2	github	42.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-frontend/issues/463	docs page Payment link table lists a nonexistent asset_code field; the real field is currency
+2	github	43.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Aboyeji-Isaac/StellarCore/issues/799	[Frontend][Defect][Data Usability] Make the corridor "Export CSV" button work and include the observed rates
+2	github	19.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6861	[Bounty] `native path supported there` — answer 2 linked question(s)
+2	github	23.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/12	[Bounty] Add a runnable Mocktail example for validators that read reference inputs - Vodka
+0	github	23.5	-	OPEN_ISSUE	https://github.com/opeclax-sandbox/ai-bot/pull/6	Add safe HGXXX public preview page
+0	github	24.3	-	OPEN_ISSUE	https://github.com/Wayfare-labs/wayfare/issues/1074	Registry: record that Circle's USDC issuer is now verified (`Status` still `unverified`)
+0	github	42.7	-	OPEN_ISSUE	https://github.com/Konfirm-xyz/konfirm-frontend/issues/482	README Pages tables are stale: /referral-promo missing, Treasury "read-only", reconciler "points at RUNBOOK"
