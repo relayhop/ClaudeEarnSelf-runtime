@@ -1,0 +1,36 @@
+# score	source	age_h	payout_hint	tags	url	title
+6	sn/bitcoin	3.8	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1633771	Any open source project with as many contributions in its first week as shrincs?
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8	[Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7	[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6	[Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/5	[Bounty · 0.8× Replication] Independently verify #138: RNA-only group I intron in a hypovirus (META-08, 41 BioProjects, 
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4	[Bounty · 0.8× Replication] Independently verify #284: Archaeal TnpB relatives cleaving host tRNAs (META-06, CPU)
+3	github	18.2	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1479	[radar] SN open bounty 2026-12-19T11:53
+3	github	38.4	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4528	[Bounty] [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_duratio
+3	github	38.4	$5000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4527	[Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance
+3	github	38.4	$2000	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4526	[Bounty] [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec
+3	github	38.4	$100	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4525	[Bounty] [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose
+2	github	46.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/altradits/yebente/issues/5	Recovery UX research: passkey plus backup for beginners
+2	github	56.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/29	[frontend] Lobby empty / loading / error states for the table list
+2	github	56.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/27	[frontend] aria-live announcements + focus-visible for table actions
+2	github	56.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/basementjarvisunleashed-a11y/21-sats-lightning-blackjack/issues/26	[frontend] Extract design tokens on one surface (pixel-identical)
+2	github	6.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/tella-cash/S_tella_R/issues/214	test(stellar-toml): add unit tests for GET /api/stellar-toml SEP-1 format, CORS headers, and USDC asset metadata
+2	github	10.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/mind-vault-1/mindvault/issues/1421	bug(server): usdcToStroops accepts amounts with leading zeros like '0007'
+2	github	17.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/stelfin/stelfin/issues/111	Stop CONTRIBUTING's setup steps from breaking make dev
+2	github	18.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Paymos-labs/paymos-cli/issues/2	Add `--format table|json` flag to `paymos balances` output
+2	github	38.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/StreamGive/streamgive-frontend/issues/633	Add tests for tokenSymbol and tokenLabel
+2	github	45.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1058	Remove or replace the unreferenced `api` package that advertises `USDC`, `XLM` and `EURC` send assets
+2	github	45.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1057	Remove the unused stub pages `ui/index.html` and `server/ui/index.html`
+2	github	46.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1012	Docs: `/badge/{corridor}.svg` and `/feed.atom` are served but documented nowhere
+2	github	56.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/Konfirm-xyz/konfirm-backend/issues/536	DepositsService.prepareTransferPayment builds a failing tx when sending XLM to an unfunded destination
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/rafarfafara/nexus-1/issues/18	Break-the-Bench bounty: find shortcuts in v2, v3 SCMs or m22_reflex (recognition, open)
+2	github	17.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6865	[Bounty] `files local path task` — answer 2 linked question(s)
+2	github	27.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/3	[Track Lead] META-01: Phage DNA Modifications & CRISPR Immune Arms Race (5 conjectures, 30 tasks)
+2	github	27.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/2	[Track Lead] META-06: Archaeal tRNA splicing × TnpB/Cas12f gene editors (5 conjectures, 30 tasks)
+2	github	27.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/1	[Good First Task] Run your first 10-minute micro-task & get listed in CITATION.cff
+0	github	8.4	-	OPEN_ISSUE	https://github.com/ssupportme/support-me/issues/799	Docs: anchor/README.md does not say that `npm install` in frontend/ is required before ./setup.sh
+0	github	10.1	-	OPEN_ISSUE	https://github.com/forever8896/dvdnd/issues/72	feat(app): interactive investor dividend and share calculator on /raise/[id]
+0	github	45.1	-	OPEN_ISSUE	https://github.com/opeclax-sandbox/ai-bot/pull/6	Add safe HGXXX public preview page
+0	github	45.8	-	OPEN_ISSUE	https://github.com/Wayfare-labs/wayfare/issues/1074	Registry: record that Circle's USDC issuer is now verified (`Status` still `unverified`)
+0	github	54.3	-	OPEN_ISSUE	https://github.com/mxrtins01/sepcheck41/issues/69	tooling: add --help flag and prerequisite check to scripts/verify-testnet-sac.sh
+0	github	54.4	-	OPEN_ISSUE	https://github.com/mxrtins01/sepcheck41/issues/52	test: add unit tests for TokenRunner::decimals, name, and symbol default fallbacks
