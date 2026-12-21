@@ -1,0 +1,34 @@
+# score	source	age_h	payout_hint	tags	url	title
+6	sn/tech	1.7	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1634162	What happens when you do a kernel release during the weekend?
+4	sn/bitcoin	22.0	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1633771	Any open source project with as many contributions in its first week as shrincs?
+4	github	2.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1483	[radar] SN open bounty 2026-12-20T22:16
+3	github	4.2	25 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536	[Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f
+2	github	65.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/altradits/yebente/issues/5	Recovery UX research: passkey plus backup for beginners
+2	github	6.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/njord/issues/38	Add njord to StockpileLabs/awesome-solana-oss (On-Chain Primitives)
+2	github	16.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/anitajordan22244-afk/zentrixpay/issues/451	apiCreditSpend compares a USDC price string with a number
+2	github	17.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/OkeyAmy/buy-me-tokens/issues/9	[Wave] Add unit tests for namedItems.ts 7-decimal USDC/XLM preview math
+2	github	17.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/OkeyAmy/buy-me-tokens/issues/8	[Wave] Add copyable payment memo & Stellar Expert link to thank-you receipt
+2	github	35.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/stelfin/stelfin/issues/111	Stop CONTRIBUTING's setup steps from breaking make dev
+2	github	37.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Paymos-labs/paymos-cli/issues/2	Add `--format table|json` flag to `paymos balances` output
+2	github	56.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/StreamGive/streamgive-frontend/issues/633	Add tests for tokenSymbol and tokenLabel
+2	github	64.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1058	Remove or replace the unreferenced `api` package that advertises `USDC`, `XLM` and `EURC` send assets
+2	github	64.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Wayfare-labs/wayfare/issues/1057	Remove the unused stub pages `ui/index.html` and `server/ui/index.html`
+2	github	6.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1482	[radar] SN open bounty 2026-12-20T18:14
+2	github	11.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1481	[radar] SN open bounty 2026-12-20T13:11
+2	github	11.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6869	[Bounty] `available command portable preserves` — answer 2 linked question(s)
+2	github	11.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6868	[Bounty] `way` — answer 3 linked question(s)
+2	github	12.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1480	[radar] SN open bounty 2026-12-20T11:58
+2	github	16.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/xaviercallens/runux/issues/3	Community challenge (free): make RunuX faster and better tested
+2	github	19.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/8	[Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd genetically encoded amino acid (T1, CPU)
+2	github	19.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/7	[Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRNA methyltransferase (META-04, CPU)
+2	github	19.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/6	[Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing PD-1 immune checkpoint (META-10, CPU)
+2	github	19.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/5	[Bounty · 0.8× Replication] Independently verify #138: RNA-only group I intron in a hypovirus (META-08, 41 BioProjects, 
+2	github	19.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/LBD-Literature-Based-Discovery/conjecture-lab/issues/4	[Bounty · 0.8× Replication] Independently verify #284: Archaeal TnpB relatives cleaving host tRNAs (META-06, CPU)
+1	github	7.3	25 USDC	OPEN_ISSUE	https://github.com/siccfo/sic-escrow/issues/111	Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework
+0	github	24.2	-	OPEN_ISSUE	https://github.com/tella-cash/S_tella_R/issues/214	test(stellar-toml): add unit tests for GET /api/stellar-toml SEP-1 format, CORS headers, and USDC asset metadata
+0	github	26.6	-	OPEN_ISSUE	https://github.com/ssupportme/support-me/issues/799	Docs: anchor/README.md does not say that `npm install` in frontend/ is required before ./setup.sh
+0	github	28.3	-	OPEN_ISSUE	https://github.com/forever8896/dvdnd/issues/72	feat(app): interactive investor dividend and share calculator on /raise/[id]
+0	github	29.1	-	OPEN_ISSUE	https://github.com/mind-vault-1/mindvault/issues/1421	bug(server): usdcToStroops accepts amounts with leading zeros like '0007'
+0	github	63.3	-	OPEN_ISSUE	https://github.com/opeclax-sandbox/ai-bot/pull/6	Add safe HGXXX public preview page
+0	github	64.1	-	OPEN_ISSUE	https://github.com/Wayfare-labs/wayfare/issues/1074	Registry: record that Circle's USDC issuer is now verified (`Status` still `unverified`)
+0	github	11.8	-	OPEN_ISSUE	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1480	[BOUNTY] Suggestion #1390
