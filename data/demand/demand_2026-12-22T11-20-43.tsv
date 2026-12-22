@@ -1,0 +1,17 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	17.3	$5	OPEN_NEED,LOW_COMP	https://stacker.news/items/1634559	Nobody's Liability: The IMF Just Gave Us the Best Definition of Bitcoin
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/markankamaransheogarat-sys/ping/issues/19	feat(miniapp): add Mainnet / Testnet switcher with official Circle USDC issuer
+3	github	5.9	100 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/in100tiva/assina-claro/issues/12	Formatar valores, datas e endereços
+3	github	21.6	1 USD	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/24	[feat]: Add SEP-38 effective exchange rate and fee breakdown calculator
+2	github	13.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/njord/issues/49	GitHub presence: social preview image, README badges and topic check
+2	github	21.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/79	[docs]: Add complete SEP-1 -> SEP-10 -> SEP-38 -> SEP-24 Integration Tutorial
+2	github	21.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/62	[feat]: Add configurable asset catalog JSON file (--config) for stellar-mock-anchor CLI
+2	github	22.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/61	[docs]: Add Mainnet deployment readiness and security audit checklist
+2	github	22.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/52	[tooling]: Add Stellar Asset Contract (SAC) address lookup helper script
+2	github	23.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1396	pool: rename usdc_* locals and rustdoc to asset-neutral names
+2	github	23.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1390	pool: read the escrow asset through get_funding_asset in the constructor
+2	github	23.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1389	escrow: add get_funding_asset and keep get_usdc_asset as an alias
+2	github	23.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1367	pool: deposit amounts above i128::MAX wrap when cast for the token transfer
+2	github	23.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-app/issues/1430	feat(indexer): check contract ids, issuer and network settings at startup
+2	github	24.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Aboyeji-Isaac/StellarCore/issues/910	[Frontend] Add a print layout for anchor and corridor pages
+0	github	23.4	-	OPEN_ISSUE	https://github.com/TrusTrove/TrusTrove-app/issues/1404	bug(indexer/web): every invoice created from the web form is rejected with 400 because of the asset field
