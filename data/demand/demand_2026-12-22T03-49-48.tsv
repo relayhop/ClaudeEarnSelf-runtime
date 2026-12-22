@@ -1,0 +1,32 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	9.8	$5	OPEN_NEED,LOW_COMP	https://stacker.news/items/1634559	Nobody's Liability: The IMF Just Gave Us the Best Definition of Bitcoin
+4	github	2.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1490	[radar] SN open bounty 2026-12-22T01:18
+4	github	3.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1489	[radar] SN open bounty 2026-12-22T00:40
+3	github	14.1	1 USD	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/24	[feat]: Add SEP-38 effective exchange rate and fee breakdown calculator
+2	github	5.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/njord/issues/49	GitHub presence: social preview image, README badges and topic check
+2	github	14.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/79	[docs]: Add complete SEP-1 -> SEP-10 -> SEP-38 -> SEP-24 Integration Tutorial
+2	github	14.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/62	[feat]: Add configurable asset catalog JSON file (--config) for stellar-mock-anchor CLI
+2	github	14.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/61	[docs]: Add Mainnet deployment readiness and security audit checklist
+2	github	14.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/52	[tooling]: Add Stellar Asset Contract (SAC) address lookup helper script
+2	github	15.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1396	pool: rename usdc_* locals and rustdoc to asset-neutral names
+2	github	15.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1390	pool: read the escrow asset through get_funding_asset in the constructor
+2	github	15.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1389	escrow: add get_funding_asset and keep get_usdc_asset as an alias
+2	github	15.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1367	pool: deposit amounts above i128::MAX wrap when cast for the token transfer
+2	github	15.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-app/issues/1430	feat(indexer): check contract ids, issuer and network settings at startup
+2	github	17.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Aboyeji-Isaac/StellarCore/issues/910	[Frontend] Add a print layout for anchor and corridor pages
+2	github	34.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/njord/issues/38	Add njord to StockpileLabs/awesome-solana-oss (On-Chain Primitives)
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/8	[options] Suggest the closest option for a mistyped name
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/7	[options] Accept unique prefixes of long option names
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/6	[options] Read option defaults from environment variables
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/5	[options] Restrict an option to a set of choices
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/4	[options] Convert option values with `type`
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/3	[options] Flags that can be turned off with `--no-`
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/2	[options] Short options written together
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/1	[options] Options that can be given more than once
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-flagstem/issues/8	[options] Suggest the closest option for a mistyped name
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-flagstem/issues/7	[options] Accept unique prefixes of long option names
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-flagstem/issues/6	[options] Read option defaults from environment variables
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/dmarzzz/bounty-flagstem/issues/4	[options] Convert option values with `type`
+1	github	6.8	$5	OPEN_ISSUE	https://github.com/dmarzzz/bounty-flagstem/issues/5	[options] Restrict an option to a set of choices ($5 bounty)
+0	github	15.9	-	OPEN_ISSUE	https://github.com/TrusTrove/TrusTrove-app/issues/1404	bug(indexer/web): every invoice created from the web form is rejected with 400 because of the asset field
+0	github	44.1	-	OPEN_ISSUE	https://github.com/anitajordan22244-afk/zentrixpay/issues/451	apiCreditSpend compares a USDC price string with a number
