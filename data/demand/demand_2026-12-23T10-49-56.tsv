@@ -1,0 +1,34 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	20.1	1BTC	OPEN_NEED,LOW_COMP	https://stacker.news/items/1635082	The cost of a false alarm - Bull Bitcoin
+4	github	1.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/polybot/issues/150	Update Polymarket V2 wallet setup, pUSD guidance and README live-trading status
+4	github	3.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Novatip/novatip-web/issues/751	A custom amount of .5 or 5. is rejected as invalid
+3	github	29.4	100 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/in100tiva/assina-claro/issues/12	Formatar valores, datas e endereços
+3	github	45.1	1 USD	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/24	[feat]: Add SEP-38 effective exchange rate and fee breakdown calculator
+2	sn/bitcoin	14.3	-	OPEN_NEED	https://stacker.news/items/1635250	000011-bitcoin-upgrade/README.md at main · anthropics/crypto-notes
+2	sn/bitcoin	18.1	-	OPEN_NEED	https://stacker.news/items/1635161	Is Bitcoin Dead?
+2	github	24.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/markankamaransheogarat-sys/ping/issues/19	feat(miniapp): add Mainnet / Testnet switcher with official Circle USDC issuer
+2	github	36.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/njord/issues/49	GitHub presence: social preview image, README badges and topic check
+2	github	45.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/79	[docs]: Add complete SEP-1 -> SEP-10 -> SEP-38 -> SEP-24 Integration Tutorial
+2	github	45.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/62	[feat]: Add configurable asset catalog JSON file (--config) for stellar-mock-anchor CLI
+2	github	45.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/61	[docs]: Add Mainnet deployment readiness and security audit checklist
+2	github	45.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/52	[tooling]: Add Stellar Asset Contract (SAC) address lookup helper script
+2	github	46.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1396	pool: rename usdc_* locals and rustdoc to asset-neutral names
+2	github	46.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1390	pool: read the escrow asset through get_funding_asset in the constructor
+2	github	46.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1389	escrow: add get_funding_asset and keep get_usdc_asset as an alias
+2	github	46.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1367	pool: deposit amounts above i128::MAX wrap when cast for the token transfer
+2	github	12.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1483	[BOUNTY] Suggestion #1384
+2	github	18.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1495	[radar] SN open bounty 2026-12-22T16:38
+2	github	19.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1494	[radar] SN open bounty 2026-12-22T15:00
+2	github	20.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6900	[Bounty] `pdf powershell project way` — answer 2 linked question(s)
+2	github	21.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1493	[radar] SN open bounty 2026-12-22T13:51
+2	github	26.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1492	[radar] SN open bounty 2026-12-22T08:44
+2	github	27.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1491	[radar] SN open bounty 2026-12-22T07:04
+2	github	33.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1490	[radar] SN open bounty 2026-12-22T01:18
+2	github	34.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1489	[radar] SN open bounty 2026-12-22T00:40
+2	github	37.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/8	[options] Suggest the closest option for a mistyped name
+2	github	37.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/7	[options] Accept unique prefixes of long option names
+2	github	37.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/6	[options] Read option defaults from environment variables
+2	github	37.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/4	[options] Convert option values with `type`
+2	github	37.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/decentralpark1/optgrove/issues/3	[options] Flags that can be turned off with `--no-`
+0	github	46.8	-	OPEN_ISSUE	https://github.com/TrusTrove/TrusTrove-app/issues/1430	feat(indexer): check contract ids, issuer and network settings at startup
+0	github	37.8	-	OPEN_ISSUE	https://github.com/decentralpark1/optgrove/issues/5	[options] Restrict an option to a set of choices
