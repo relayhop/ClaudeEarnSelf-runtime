@@ -1,0 +1,18 @@
+{
+  "snapshot_rows": 10177,
+  "unique_products": 9003,
+  "violation_count": 145,
+  "violation_rate_pct": 1.61,
+  "per_rule": {
+    "GP15": 138,
+    "GP46": 2,
+    "GP27": 5
+  },
+  "per_layer": {
+    "layer_1": 145
+  },
+  "per_severity": {
+    "high": 140,
+    "low_due_to_patchy_enforcement": 5
+  }
+}
