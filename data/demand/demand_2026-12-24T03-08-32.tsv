@@ -1,0 +1,34 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	2.1	$50	OPEN_ISSUE,LOW_COMP	https://github.com/Directcode2/floky-board/issues/117	[BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop
+5	github	2.1	$50	OPEN_ISSUE,LOW_COMP	https://github.com/Directcode2/floky-board/issues/116	[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+5	github	2.1	$50	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/142	🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+5	github	2.1	$50	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/141	🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop
+4	sn/bitcoin	11.1	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1635611	What does an ECC break involve in engineering terms?
+4	github	0.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Solizardking/crust-svm/issues/7	[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)
+4	github	0.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Solizardking/crust-svm/issues/6	[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)
+4	github	0.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Solizardking/crust-svm/issues/5	[Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM replay (0.25 SOL)
+4	github	0.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Solizardking/crust-svm/issues/4	[Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean (0.25 SOL)
+4	github	0.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Solizardking/crust-svm/issues/3	[Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL)
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/riverside-pirates/shipyard/issues/23	List the skills guides in the Shipyard README
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/riverside-pirates/shipyard/issues/22	Add one problem you hit to Troubleshooting
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/riverside-pirates/shipyard/issues/21	Add a "Spot a mistake?" line to the guides README
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/riverside-pirates/shipyard/issues/20	Make each Python Tutor link say which day it is
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/riverside-pirates/shipyard/issues/19	Say what "the order" means in Troubleshooting
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/riverside-pirates/shipyard/issues/18	Add "fork" and "issue" to the glossary
+3	github	45.7	100 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/in100tiva/assina-claro/issues/12	Formatar valores, datas e endereços
+3	github	61.4	1 USD	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/24	[feat]: Add SEP-38 effective exchange rate and fee breakdown calculator
+2	sn/bitcoin	12.2	-	OPEN_NEED	https://stacker.news/items/1635577	Arket: A beautiful non-custodial P2P exchange with multisig escrow on Ark.
+2	sn/bitcoin	7.2	-	OPEN_NEED	https://stacker.news/items/1635759	Waystone in the Fog of War - 7d5x9
+2	github	17.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/polybot/issues/150	Update Polymarket V2 wallet setup, pUSD guidance and README live-trading status
+2	github	52.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/njord/issues/49	GitHub presence: social preview image, README badges and topic check
+2	github	61.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/79	[docs]: Add complete SEP-1 -> SEP-10 -> SEP-38 -> SEP-24 Integration Tutorial
+2	github	61.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/stellar-sep-kit/issues/62	[feat]: Add configurable asset catalog JSON file (--config) for stellar-mock-anchor CLI
+2	github	62.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/61	[docs]: Add Mainnet deployment readiness and security audit checklist
+2	github	62.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-dove-labs/soroban-stream-vault/issues/52	[tooling]: Add Stellar Asset Contract (SAC) address lookup helper script
+2	github	63.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1396	pool: rename usdc_* locals and rustdoc to asset-neutral names
+2	github	63.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1390	pool: read the escrow asset through get_funding_asset in the constructor
+2	github	63.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1389	escrow: add get_funding_asset and keep get_usdc_asset as an alias
+2	github	63.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/TrusTrove/TrusTrove-contract/issues/1367	pool: deposit amounts above i128::MAX wrap when cast for the token transfer
+0	github	15.4	-	OPEN_ISSUE	https://github.com/Arbiter-xyz/arbiter-app/issues/745	Stake amount input has no label, only an English "Amount" placeholder
+0	github	19.4	-	OPEN_ISSUE	https://github.com/Novatip/novatip-web/issues/751	A custom amount of .5 or 5. is rejected as invalid
+0	github	63.2	-	OPEN_ISSUE	https://github.com/TrusTrove/TrusTrove-app/issues/1430	feat(indexer): check contract ids, issuer and network settings at startup
