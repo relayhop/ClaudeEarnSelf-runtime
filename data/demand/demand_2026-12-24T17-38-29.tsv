@@ -1,0 +1,25 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	4.2	1000sats	BOUNTY	https://stacker.news/items/1636074	Christmas greeting card v4 [100x gift inside]
+4	github	2.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/363	Move the creator page and its payment card to the shared UI
+4	github	1.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/35	[Bounty] Recover a multi-query ledger read after disconnection - Ogmios
+4	github	1.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/34	[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK
+4	github	1.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/33	[Bounty] Run an external blueprint in the Scalus emulator - Scalus
+4	github	1.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/32	[Bounty] Compare validator releases against saved spends - OpShin
+4	github	1.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/31	[Bounty] Preview effective listeners and detect deployment conflicts - Dolos
+4	github	1.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/30	[Bounty] Preview sponsorship changes before signing - UTxOS
+4	github	3.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1496	[radar] SN open bounty 2026-12-24T14:24
+3	github	60.2	100 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/in100tiva/assina-claro/issues/12	Formatar valores, datas e endereços
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4559	[Bounty] 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558	[Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4557	[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4556	[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprob
+2	sn/bitcoin	5.1	-	OPEN_NEED	https://stacker.news/items/1636050	Are they launching cyberattacks on banks to push digital currencies on us?
+2	sn/bitcoin	21.7	-	OPEN_NEED	https://stacker.news/items/1635759	Waystone in the Fog of War - 7d5x9
+2	github	31.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/polybot/issues/150	Update Polymarket V2 wallet setup, pUSD guidance and README live-trading status
+2	github	67.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/njord/issues/49	GitHub presence: social preview image, README badges and topic check
+2	github	5.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6972	[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）
+2	github	5.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6971	[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）
+0	github	29.9	-	OPEN_ISSUE	https://github.com/Arbiter-xyz/arbiter-app/issues/745	Stake amount input has no label, only an English "Amount" placeholder
+0	github	33.9	-	OPEN_ISSUE	https://github.com/Novatip/novatip-web/issues/751	A custom amount of .5 or 5. is rejected as invalid
+0	github	14.5	-	OPEN_ISSUE	https://github.com/Solizardking/crust-svm/issues/7	[Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplicate accounts) (0.25 SOL)
+0	github	14.5	-	OPEN_ISSUE	https://github.com/Solizardking/crust-svm/issues/6	[Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 SOL)
