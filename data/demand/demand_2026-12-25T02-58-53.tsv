@@ -1,0 +1,25 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	2.0	$7.47274	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/144	🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [
+5	github	2.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561	[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo
+4	sn/bitcoin	13.6	1000sats	BOUNTY	https://stacker.news/items/1636074	Christmas greeting card v4 [100x gift inside]
+4	github	2.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1500	[radar] SN open bounty 2026-12-25T00:16
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1499	[radar] SN open bounty 2026-12-24T23:25
+3	github	69.6	100 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/in100tiva/assina-claro/issues/12	Formatar valores, datas e endereços
+2	sn/bitcoin	5.0	-	OPEN_NEED	https://stacker.news/items/1636418	SHRINCS Explained · Post-quantum signatures for Bitcoin
+2	sn/bitcoin	14.4	-	OPEN_NEED	https://stacker.news/items/1636050	Are they launching cyberattacks on banks to push digital currencies on us?
+2	github	7.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/blue-stellar/blue-core/issues/11	feat(stellar): add Stellar Asset Contract (SAC) address derivation & metadata helper
+2	github	11.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/363	Move the creator page and its payment card to the shared UI
+2	github	41.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/polybot/issues/150	Update Polymarket V2 wallet setup, pUSD guidance and README live-trading status
+2	github	6.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1498	[radar] SN open bounty 2026-12-24T20:09
+2	github	8.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1497	[radar] SN open bounty 2026-12-24T18:39
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/35	[Bounty] Recover a multi-query ledger read after disconnection - Ogmios
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/34	[Bounty] Rebuild affected payments when a parent transaction changes - Evolution SDK
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/33	[Bounty] Run an external blueprint in the Scalus emulator - Scalus
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/32	[Bounty] Compare validator releases against saved spends - OpShin
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/31	[Bounty] Preview effective listeners and detect deployment conflicts - Dolos
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/alwaystrueio/devx-bounties/issues/30	[Bounty] Preview sponsorship changes before signing - UTxOS
+2	github	12.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1496	[radar] SN open bounty 2026-12-24T14:24
+2	github	14.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6972	[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）
+2	github	14.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6971	[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）
+0	github	39.2	-	OPEN_ISSUE	https://github.com/Arbiter-xyz/arbiter-app/issues/745	Stake amount input has no label, only an English "Amount" placeholder
+0	github	43.2	-	OPEN_ISSUE	https://github.com/Novatip/novatip-web/issues/751	A custom amount of .5 or 5. is rejected as invalid
