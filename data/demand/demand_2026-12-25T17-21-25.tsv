@@ -1,0 +1,24 @@
+# score	source	age_h	payout_hint	tags	url	title
+6	sn/tech	2.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1636677	Why is Meta destroying its engineering organization?
+4	github	0.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-invoice-generator/stellar-invoice-generator-backend/issues/4	[100 pts] [STELLAR] Multi-Asset Registry & Verified Issuer Allowlist Helper
+4	github	1.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/INDIGOAZUL/la-tanda-web/issues/445	[BUG] Settings tabs overlap on phones (configuracion.html)
+4	github	3.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1505	[radar] SN open bounty 2026-12-25T14:11
+4	github	3.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1504	[radar] SN open bounty 2026-12-25T13:32
+4	github	3.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1503	[radar] SN open bounty 2026-12-25T13:32
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563	[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4562	[Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agent
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/118	[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro
+3	github	10.3	$50	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/117	[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swar
+3	github	16.4	$7.47274	OPEN_ISSUE,LOW_COMP	https://github.com/alfrexo95/bounty-bot/issues/144	🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [
+3	github	16.6	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4561	[Bounty] [BOUNTY $50] welshDog/HyperCode-V1#81 — Claim: crear 3 ejemplos de HyperCode (bo
+2	sn/bitcoin	19.4	-	OPEN_NEED	https://stacker.news/items/1636418	SHRINCS Explained · Post-quantum signatures for Bitcoin
+2	github	21.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/blue-stellar/blue-core/issues/11	feat(stellar): add Stellar Asset Contract (SAC) address derivation & metadata helper
+2	github	26.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/363	Move the creator page and its payment card to the shared UI
+2	github	55.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/polybot/issues/150	Update Polymarket V2 wallet setup, pUSD guidance and README live-trading status
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1502	[radar] SN open bounty 2026-12-25T06:23
+2	github	11.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1501	[radar] SN open bounty 2026-12-25T05:46
+2	github	17.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1500	[radar] SN open bounty 2026-12-25T00:16
+2	github	17.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1499	[radar] SN open bounty 2026-12-24T23:25
+2	github	21.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1498	[radar] SN open bounty 2026-12-24T20:09
+0	github	53.6	-	OPEN_ISSUE	https://github.com/Arbiter-xyz/arbiter-app/issues/745	Stake amount input has no label, only an English "Amount" placeholder
+0	github	57.6	-	OPEN_ISSUE	https://github.com/Novatip/novatip-web/issues/751	A custom amount of .5 or 5. is rejected as invalid
