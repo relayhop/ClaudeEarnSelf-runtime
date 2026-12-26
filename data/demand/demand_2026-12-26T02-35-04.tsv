@@ -1,0 +1,25 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	0.4	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/129	[BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — eligibility question before claiming
+5	github	0.6	$100	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/128	[BOUNTY $100] fastify/fastify#7476 — [Docs bounty request $100] Runnable validation + serialization example with inje
+5	github	1.2	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/126	[BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long floats across a weaving repeat
+5	github	1.6	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/124	[BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tutorial — why Berlin sees 02:30 twice
+5	github	2.3	$75	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4566	[Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] 
+5	github	2.3	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4564	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a thermal 
+5	github	2.3	$100	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4565	[Bounty] [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: do
+5	github	3.9	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/123	[BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a thermal printer row cooldown simulator
+4	sn/tech	12.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1636677	Why is Meta destroying its engineering organization?
+4	github	3.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/blixtrade/multichain-wallet-tracker/issues/4	Add Linea, Blast, Sonic, and Unichain entries to EVM_CHAINS
+3	github	5.3	$100	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/121	[BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: document pnpm/bun install alongside npm
+3	github	6.0	$75	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/119	[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent quickstart 
+3	github	19.5	$50	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4563	[Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNT
+2	sn/bitcoin	6.4	-	OPEN_NEED	https://stacker.news/items/1636829	I bought honey with sats without the merchant accepting Bitcoin
+2	github	10.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-invoice-generator/stellar-invoice-generator-backend/issues/4	[100 pts] [STELLAR] Multi-Asset Registry & Verified Issuer Allowlist Helper
+2	github	30.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/blue-stellar/blue-core/issues/11	feat(stellar): add Stellar Asset Contract (SAC) address derivation & metadata helper
+2	github	35.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/363	Move the creator page and its payment card to the shared UI
+2	github	64.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptuon/polybot/issues/150	Update Polymarket V2 wallet setup, pUSD guidance and README live-trading status
+2	github	10.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/INDIGOAZUL/la-tanda-web/issues/445	[BUG] Settings tabs overlap on phones (configuracion.html)
+2	github	12.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1505	[radar] SN open bounty 2026-12-25T14:11
+2	github	13.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1504	[radar] SN open bounty 2026-12-25T13:32
+2	github	13.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1503	[radar] SN open bounty 2026-12-25T13:32
+0	github	62.8	-	OPEN_ISSUE	https://github.com/Arbiter-xyz/arbiter-app/issues/745	Stake amount input has no label, only an English "Amount" placeholder
+0	github	66.8	-	OPEN_ISSUE	https://github.com/Novatip/novatip-web/issues/751	A custom amount of .5 or 5. is rejected as invalid
