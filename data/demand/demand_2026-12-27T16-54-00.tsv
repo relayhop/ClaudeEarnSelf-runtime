@@ -1,0 +1,26 @@
+# score	source	age_h	payout_hint	tags	url	title
+6	sn/bitcoin	0.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1637474	Sunday Survey: Do you have money in Coinbase?
+5	github	2.0	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4610	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: w
+5	github	2.0	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4609	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box r
+5	github	2.0	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4607	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3096 — [Feature]: [bounty] Python port — 
+5	github	2.0	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4608	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3093 — [bounty] Python port — cold-chain 
+5	github	2.0	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4606	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler c
+5	github	2.0	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4605	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3128 — [bounty] Python port — rolling att
+5	github	3.8	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/170	[BOUNTY $25] bad-antics/lateralus-lang#3128 — [bounty] Python port — rolling attendance alerts with excused sessions
+4	github	0.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1507	[radar] SN open bounty 2026-12-27T16:01
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1506	[radar] SN open bounty 2026-12-27T13:00
+3	github	9.5	2
+
+usdc	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/901	DEX Router picks the worse pool when the output token has different decimals
+3	github	4.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/169	[BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler coverage along a garden bed
+3	github	7.3	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/166	[BOUNTY $25] bad-antics/lateralus-lang#3093 — [bounty] Python port — cold-chain temperature excursion summary
+3	github	7.7	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/165	[BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box replenishment with price and surplus tie-
+3	github	7.9	$0	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/7100	[Bounty][$0][content] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Verification）
+3	github	7.9	$0	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/7099	[Bounty][$0][content] 补厚偏薄 lesson：正文 <600 字符的 119 篇（对应 GSC「已抓取未编入索引」）
+2	sn/tech	23.4	-	OPEN_NEED	https://stacker.news/items/1637160	Who Took Down Anna's Archive?
+2	github	20.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/hffgzktbcc-blip/ounce-core/issues/1704	Outside rerun wanted: GPS satellite orbits or the atom simulations
+2	github	19.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/suenot/tradersdk/issues/262	marketdata: add One Trading, spot and perpetuals
+2	github	41.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/blixtrade/multichain-wallet-tracker/issues/4	Add Linea, Blast, Sonic, and Unichain entries to EVM_CHAINS
+2	github	48.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-invoice-generator/stellar-invoice-generator-backend/issues/4	[100 pts] [STELLAR] Multi-Asset Registry & Verified Issuer Allowlist Helper
+2	github	69.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/blue-stellar/blue-core/issues/11	feat(stellar): add Stellar Asset Contract (SAC) address derivation & metadata helper
+1	github	6.9	$25	OPEN_ISSUE	https://github.com/Bx1-dev/bounty-board/issues/167	[BOUNTY $25] bad-antics/lateralus-lang#3096 — [Feature]: [bounty] Python port — round-robin tournament fixture generator
