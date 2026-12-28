@@ -1,0 +1,25 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	0.2	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/177	[BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial - filter shipment rows with a per-label ma
+5	github	0.7	$2665.98	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/175	[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked
+5	github	1.4	$200	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/174	[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)
+5	github	2.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4613	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi
+5	github	2.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/173	[BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi
+4	sn/bitcoin	9.6	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1637474	Sunday Survey: Do you have money in Coinbase?
+4	github	1.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/479	Fix the email files named in the contributing guide
+4	github	0.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1509	[radar] SN open bounty 2026-12-28T00:55
+3	github	18.2	2
+
+usdc	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/901	DEX Router picks the worse pool when the output token has different decimals
+3	github	6.2	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4611	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a p
+3	github	6.2	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4612	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3151 — [bounty] Python port — wait times 
+3	github	8.2	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/172	[BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a perfect bigram score hides a different st
+3	github	10.7	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4610	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: w
+3	github	10.7	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4609	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box r
+3	github	10.7	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4608	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3093 — [bounty] Python port — cold-chain 
+2	github	29.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/hffgzktbcc-blip/ounce-core/issues/1704	Outside rerun wanted: GPS satellite orbits or the atom simulations
+2	github	28.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/suenot/tradersdk/issues/262	marketdata: add One Trading, spot and perpetuals
+2	github	50.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/blixtrade/multichain-wallet-tracker/issues/4	Add Linea, Blast, Sonic, and Unichain entries to EVM_CHAINS
+2	github	57.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/stellar-invoice-generator/stellar-invoice-generator-backend/issues/4	[100 pts] [STELLAR] Multi-Asset Registry & Verified Issuer Allowlist Helper
+2	github	5.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1508	[radar] SN open bounty 2026-12-27T20:34
+2	github	9.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1507	[radar] SN open bounty 2026-12-27T16:01
+1	github	8.6	$25	OPEN_ISSUE	https://github.com/Bx1-dev/bounty-board/issues/171	[BOUNTY $25] bad-antics/lateralus-lang#3151 — [bounty] Python port — wait times at two checkout lanes
