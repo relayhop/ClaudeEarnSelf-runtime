@@ -1,0 +1,23 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	0.8	$110	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/200	[BOUNTY $110] titantf/titan#4838 — Contract designer: "Untitled bounty", and the pay button writes $110.00 credits
+5	github	2.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/197	[BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life and stock rotation under daily demand
+5	github	2.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/196	[BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bowling scorer with strike and spare bonuse
+5	github	2.9	$100	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/195	[BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + Tongxin: checkout and card return integrat
+5	github	3.2	$250	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/194	[BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest
+4	github	1.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1512	[radar] SN open bounty 2026-12-28T18:54
+4	github	3.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1511	[radar] SN open bounty 2026-12-28T16:20
+3	github	36.5	2
+
+usdc	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/901	DEX Router picks the worse pool when the output token has different decimals
+3	github	4.2	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/192	[BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutorial — typed fields and exact escaping
+3	github	4.4	$300	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/191	[BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures
+3	github	5.0	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/190	[BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect replayed rows at a monthly export boundary
+3	github	5.2	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/189	[BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — reconcile turnstile passenger counts
+3	github	5.9	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/188	[BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-Lateralus port
+3	github	6.6	$25	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/187	[BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting silent intervals in PCM audio
+3	github	7.9	$100	OPEN_ISSUE,LOW_COMP	https://github.com/Bx1-dev/bounty-board/issues/186	[BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + Tongxin: extend a guest card for a stay
+2	github	47.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/hffgzktbcc-blip/ounce-core/issues/1704	Outside rerun wanted: GPS satellite orbits or the atom simulations
+2	github	20.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/479	Fix the email files named in the contributing guide
+2	github	47.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/suenot/tradersdk/issues/262	marketdata: add One Trading, spot and perpetuals
+2	github	68.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/blixtrade/multichain-wallet-tracker/issues/4	Add Linea, Blast, Sonic, and Unichain entries to EVM_CHAINS
+2	github	8.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1492	[BOUNTY] Suggestion #1383
