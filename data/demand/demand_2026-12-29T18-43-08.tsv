@@ -1,0 +1,24 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	0.8	256 usdc	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1014	`WeightedCurve` prices a swap that Balancer refuses: more than 30% of the pool's balance
+5	github	0.8	000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1013	`dex.Tape.replay`: after a checkpoint that does not match, the rows go on from the old reserves
+4	sn/bitcoin	3.8	-	OPEN_NEED	https://stacker.news/items/1638552	bwk-bitcoin: bwk, a Rust wallet kit, and Reckless
+3	github	59.3	2
+
+usdc	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/901	DEX Router picks the worse pool when the output token has different decimals
+3	github	21.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh
+3	github	21.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep
+3	github	21.5	$100	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635	[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To
+3	github	21.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s
+3	github	21.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-La
+3	github	21.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4631	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect repl
+3	github	21.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec
+3	github	21.5	$300	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4630	[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures
+3	github	21.5	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4629	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutori
+2	sn/bitcoin	13.7	-	OPEN_NEED	https://stacker.news/items/1638374	Paying My Bills with Bitcoin, No Exchange Needed
+2	sn/bitcoin	5.7	-	OPEN_NEED	https://stacker.news/items/1638508	I2P change in core?
+2	github	70.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/hffgzktbcc-blip/ounce-core/issues/1704	Outside rerun wanted: GPS satellite orbits or the atom simulations
+2	github	5.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/rythm-stellar/app/issues/4	USDC trustline check and "Add USDC" transaction
+2	github	43.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/479	Fix the email files named in the contributing guide
+2	github	69.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/suenot/tradersdk/issues/262	marketdata: add One Trading, spot and perpetuals
+2	github	8.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1514	[radar] SN open bounty 2026-12-29T10:45
+2	github	16.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1513	[radar] SN open bounty 2026-12-29T02:19
