@@ -1,0 +1,25 @@
+# score	source	age_h	payout_hint	tags	url	title
+3	github	9.4	000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1068	`dex`: `swap()` always reports a price impact of 0, and a fee of 150% is accepted
+3	github	21.1	256 usdc	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1014	`WeightedCurve` prices a swap that Balancer refuses: more than 30% of the pool's balance
+3	github	21.1	000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1013	`dex.Tape.replay`: after a checkpoint that does not match, the rows go on from the old reserves
+3	github	41.8	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4636	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutorial — rep
+3	github	41.8	$100	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4635	[Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + To
+3	github	41.8	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4634	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting s
+3	github	41.8	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4633	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-La
+3	github	41.8	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4631	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3275 — [bounty] Python port — detect repl
+3	github	41.8	$25	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4632	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec
+3	github	41.8	$300	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4630	[Bounty] [BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures
+2	sn/bitcoin	19.4	-	OPEN_NEED	https://stacker.news/items/1638725	I need to buy a 2TB SSD, what's your favorite brand?
+2	github	5.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/17	Show the issuer of tokens that have no price
+2	github	5.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/15	Filter rows by asset
+2	github	5.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/5	Explain money received from a claimable balance
+2	github	5.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/2	Offer NGN, INR and BRL as statement currencies
+2	github	8.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1088	Uniswap v3, Orca and Raydium pools: ticks in another order, or one tick listed twice, give a wrong price without an erro
+2	github	8.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1087	`dex.arb`: on a Uniswap v3 pool it finds only a small part of the profit, or no profit at all
+2	github	12.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1048	`WeightedCurve` takes the fee after scaling to 18 decimals, Balancer V2 takes it before, so quotes for USDC or WBTC are 
+2	github	25.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/rythm-stellar/app/issues/4	USDC trustline check and "Add USDC" transaction
+2	github	63.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/479	Fix the email files named in the contributing guide
+2	github	11.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/zen8labs/Credenza/issues/4	[Bounty $0] List GameCube .dol homebrew in the library
+2	github	28.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1514	[radar] SN open bounty 2026-12-29T10:45
+2	github	36.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1513	[radar] SN open bounty 2026-12-29T02:19
+1	github	41.8	$25	OPEN_ISSUE	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4637	[Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3259 — [bounty] Python port — find the sh
