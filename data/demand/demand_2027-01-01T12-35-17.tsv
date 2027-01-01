@@ -1,0 +1,22 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	6.3	$99	OPEN_NEED,LOW_COMP	https://stacker.news/items/1640072	Faulty Avalon Nano Miner fixed at last + How to make home mining affordable ?
+4	sn/bitcoin	19.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1639797	Latest Strikes #52 - December 21st-27th 2026
+4	sn/bitcoin	16.5	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1639882	HNDL: Someone Could Be Stealing Your Secrets Today, To Read It Tomorrow
+3	github	1.3	$25	OPEN_ISSUE	https://github.com/josedab/chronicle/issues/149	[BOUNTY][Docs] Urdu (ur) README (README.ur.md) — $25 proposal
+3	github	55.0	000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1068	`dex`: `swap()` always reports a price impact of 0, and a fee of 150% is accepted
+3	github	66.6	256 usdc	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1014	`WeightedCurve` prices a swap that Balancer refuses: more than 30% of the pool's balance
+3	github	66.6	000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1013	`dex.Tape.replay`: after a checkpoint that does not match, the rows go on from the old reserves
+2	github	51.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/17	Show the issuer of tokens that have no price
+2	github	51.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/15	Filter rows by asset
+2	github	51.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/5	Explain money received from a claimable balance
+2	github	51.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/2	Offer NGN, INR and BRL as statement currencies
+2	github	54.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1088	Uniswap v3, Orca and Raydium pools: ticks in another order, or one tick listed twice, give a wrong price without an erro
+2	github	54.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1087	`dex.arb`: on a Uniswap v3 pool it finds only a small part of the profit, or no profit at all
+2	github	57.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1048	`WeightedCurve` takes the fee after scaling to 18 decimals, Balancer V2 takes it before, so quotes for USDC or WBTC are 
+2	github	71.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/rythm-stellar/app/issues/4	USDC trustline check and "Add USDC" transaction
+2	github	4.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1518	[radar] SN open bounty 2027-01-01T08:04
+2	github	12.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1517	[radar] SN open bounty 2027-01-01T00:18
+2	github	18.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1516	[radar] SN open bounty 2026-12-31T18:36
+2	github	22.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1515	[radar] SN open bounty 2026-12-31T14:19
+2	github	57.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/zen8labs/Credenza/issues/4	[Bounty $0] List GameCube .dol homebrew in the library
+0	github	36.9	-	OPEN_ISSUE	https://github.com/INDIGOAZUL/la-tanda-web/issues/450	[BUG] Install banner covers the header on Android and comes back after closing
