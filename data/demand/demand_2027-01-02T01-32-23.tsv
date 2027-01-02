@@ -1,0 +1,23 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	19.3	$99	OPEN_NEED,LOW_COMP	https://stacker.news/items/1640072	Faulty Avalon Nano Miner fixed at last + How to make home mining affordable ?
+4	github	2.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1521	[radar] SN open bounty 2027-01-01T22:39
+3	github	67.9	000 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1068	`dex`: `swap()` always reports a price impact of 0, and a fee of 150% is accepted
+2	github	4.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/615	Add tests for connecting PayPal and removing payment methods
+2	github	5.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/suenot/hyperliquid-c/issues/64	Show how much of the request limit is used
+2	github	10.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Maringaa/maringa_frontend/issues/10	Display correct currency symbol in LedgerInspector instead of hardcoded Naira sign
+2	github	64.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/17	Show the issuer of tokens that have no price
+2	github	64.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/15	Filter rows by asset
+2	github	64.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/5	Explain money received from a claimable balance
+2	github	64.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/2	Offer NGN, INR and BRL as statement currencies
+2	github	66.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1088	Uniswap v3, Orca and Raydium pools: ticks in another order, or one tick listed twice, give a wrong price without an erro
+2	github	66.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1087	`dex.arb`: on a Uniswap v3 pool it finds only a small part of the profit, or no profit at all
+2	github	70.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/lrvx/lrvx/issues/1048	`WeightedCurve` takes the fee after scaling to 18 decimals, Balancer V2 takes it before, so quotes for USDC or WBTC are 
+2	github	9.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1520	[radar] SN open bounty 2027-01-01T16:35
+2	github	10.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1519	[radar] SN open bounty 2027-01-01T14:51
+2	github	17.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1518	[radar] SN open bounty 2027-01-01T08:04
+2	github	25.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1517	[radar] SN open bounty 2027-01-01T00:18
+2	github	30.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1516	[radar] SN open bounty 2026-12-31T18:36
+2	github	35.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1515	[radar] SN open bounty 2026-12-31T14:19
+2	github	70.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/zen8labs/Credenza/issues/4	[Bounty $0] List GameCube .dol homebrew in the library
+1	github	14.3	$25	OPEN_ISSUE	https://github.com/josedab/chronicle/issues/149	[BOUNTY][Docs] Urdu (ur) README (README.ur.md) — $25 proposal
+0	github	49.9	-	OPEN_ISSUE	https://github.com/INDIGOAZUL/la-tanda-web/issues/450	[BUG] Install banner covers the header on Android and comes back after closing
