@@ -1,0 +1,24 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	10.3	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1640463	NIST Says All ECC (Including Large Curve) Disallowed | SNL #257
+4	github	2.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/54	Credit for whoever suggested it
+4	github	2.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/53	A page that lists suggestions
+4	github	2.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/52	The daily sweep: funded and expired
+4	github	2.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/51	The action that checks each suggestion
+4	github	2.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/50	Rules for bounty suggestions, as pure functions
+3	github	6.0	000 sats	OPEN_ISSUE,LOW_COMP	https://github.com/tetherto/wdk-wallet-spark/issues/152	Document that `withdraw()` takes the fee out of `amountSats`
+2	github	11.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Renanuya/buymeatokens-oss/issues/615	Add tests for connecting PayPal and removing payment methods
+2	github	12.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/suenot/hyperliquid-c/issues/64	Show how much of the request limit is used
+2	github	17.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Maringaa/maringa_frontend/issues/10	Display correct currency symbol in LedgerInspector instead of hardcoded Naira sign
+2	github	71.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/17	Show the issuer of tokens that have no price
+2	github	71.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-app/issues/15	Filter rows by asset
+2	github	71.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/5	Explain money received from a claimable balance
+2	github	71.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/paytrail-income/paytrail-backend/issues/2	Offer NGN, INR and BRL as statement currencies
+2	github	9.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1521	[radar] SN open bounty 2027-01-01T22:39
+2	github	15.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1520	[radar] SN open bounty 2027-01-01T16:35
+2	github	17.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1519	[radar] SN open bounty 2027-01-01T14:51
+2	github	24.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1518	[radar] SN open bounty 2027-01-01T08:04
+2	github	32.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1517	[radar] SN open bounty 2027-01-01T00:18
+2	github	37.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1516	[radar] SN open bounty 2026-12-31T18:36
+2	github	42.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1515	[radar] SN open bounty 2026-12-31T14:19
+1	github	21.1	$25	OPEN_ISSUE	https://github.com/josedab/chronicle/issues/149	[BOUNTY][Docs] Urdu (ur) README (README.ur.md) — $25 proposal
+0	github	56.7	-	OPEN_ISSUE	https://github.com/INDIGOAZUL/la-tanda-web/issues/450	[BUG] Install banner covers the header on Android and comes back after closing
